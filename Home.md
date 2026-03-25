@@ -1,1 +1,8 @@
-Welcome to the wine_untappedgg_companion wiki!
+Project Documentation:
+======================
+
+Additional Information:
+-----------------------
+
+- [Relevant Files and Directories](Relevant-Files-and-Directories)
+- [Known Overlay Issues](Known-Overlay-Issues)
