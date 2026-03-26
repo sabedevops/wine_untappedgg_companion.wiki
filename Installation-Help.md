@@ -28,7 +28,7 @@ Some tips:
 
 `WINEPREFIX='${YOUR_WINEPREFIX}' winetricks ./untappedgg_companion.verb`
 
-* The `PROTON_REMOTE_DEBUG_CMD` is a canonicalized unix path the Untapped.gg Companion executable:
+* The `PROTON_REMOTE_DEBUG_CMD` is a canonicalized unix path of the Untapped.gg Companion executable with the following template:
 
 `%WINEPREFIX%/%LOCALAPPDATA%/Programs/untapped-companion/Untapped.gg\ Companion.exe`
 
@@ -61,3 +61,9 @@ Protontricks permissions:
 If running flatpak in one of these scenarios, you may need to grant `protontricks` access to your Steam folder.
 
 `flatpak override --user --filesystem=/path/to/Steam/ com.github.Matoking.protontricks`
+
+Some common Steam folder locations include:
+
+* `~/.var/app/com.valvesoftware.Steam/.local/share/Steam`
+* `~/.local/share/Steam`
+* `~/.steam/steam`
