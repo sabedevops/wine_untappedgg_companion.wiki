@@ -1,7 +1,9 @@
 Relevant files and directories:
 ===============================
 
-`C:\users\steamuser\AppData\Roaming\untapped-companion\config.log` is the configuration file. We seed this file with Linux specific options that allow this client to run on the platform. This file is read by the application at startup and managed by the client when you make changes to your settings so we only seed it and ignore after that.
+For our installation example, the following files are installed:
+
+`C:\users\steamuser\AppData\Roaming\untapped-companion\config.json` is the configuration file. We seed this file with Linux specific options that allow this client to run on the platform. This file is read by the application at startup and managed by the client when you make changes to your settings so we only seed it and ignore after that.
 
 `C:\users\steamuser\AppData\Local\Programs\untapped-companion` contains the `Untapped.gg Companion.exe` binary.
 
