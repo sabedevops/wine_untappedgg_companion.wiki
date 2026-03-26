@@ -32,7 +32,7 @@ Some tips:
 
 `%WINEPREFIX%/%LOCALAPPDATA%/Programs/untapped-companion/Untapped.gg\ Companion.exe`
 
-* The [gather_proton_cmd.sh](https://github.com/sabedevops/wine_untappedgg_companion/blob/master/gather_proton_cmd.sh) script shows an example of how to gather and canonicalize those values when running `protontricks`.
+* The [assemble_proton_cmd.sh](https://github.com/sabedevops/wine_untappedgg_companion/blob/master/assemble_proton_cmd.sh) script shows an example of how to assemble and canonicalize those values when running `protontricks`.
 
 * If installing using `wintericks`, you can launch `winetricks shell`
 
@@ -62,7 +62,7 @@ If running flatpak in one of these scenarios, you may need to grant `protontrick
 
 `flatpak override --user --filesystem=/path/to/Steam/ com.github.Matoking.protontricks`
 
-Some common Steam folder locations include:
+Some common Steam folder locations are:
 
 * `~/.var/app/com.valvesoftware.Steam/.local/share/Steam`
 * `~/.local/share/Steam`
