@@ -3,7 +3,7 @@ Installation Help:
 
 The repo README covers an installation that:
 
-* uses flatpak to install STEAM
+* uses flatpak to install Steam
 * runs games via proton
 * installs verbs in the proton managed WINE prefix using protontricks.
 
@@ -28,13 +28,13 @@ Some tips:
 
 `WINEPREFIX='${YOUR_WINEPREFIX}' winetricks ./untappedgg_companion.verb`
 
-* The `PROTON_REMOTE_DEBUG_CMD` is a cannonicalized unix path the Untapped.gg Companion executable:
+* The `PROTON_REMOTE_DEBUG_CMD` is a canonicalized unix path the Untapped.gg Companion executable:
 
 `%WINEPREFIX%/%LOCALAPPDATA%/Programs/untapped-companion/Untapped.gg\ Companion.exe`
 
-* The [gather_proton_cmd.sh](https://github.com/sabedevops/wine_untappedgg_companion/blob/master/untappedgg_companion.verb) script shows an example of how to gather and cannonicalize those values when running `protontricks`.
+* The [gather_proton_cmd.sh](https://github.com/sabedevops/wine_untappedgg_companion/blob/master/untappedgg_companion.verb) script shows an example of how to gather and canonicalize those values when running `protontricks`.
 
-* If installing using `wintricks`, you can launch `winetricks shell`
+* If installing using `wintericks`, you can launch `winetricks shell`
 
 ```bash
 WINEPREFIX="${YOUR_WINEPREFIX}" winetricks shell
@@ -51,7 +51,7 @@ wine cmd.exe /c echo %LOCALAPPDATA%
 wine cmd.ext /c echo %APPDATA%
 ```
 
-The config will be in a cannonicalized path of:
+The config will be in a canonicalized path of:
 
 `%WINEPREFIX%/%APPDATA%/untapped-companion/config.json`
 
