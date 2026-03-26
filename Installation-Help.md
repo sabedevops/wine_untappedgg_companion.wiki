@@ -32,7 +32,7 @@ Some tips:
 
 `%WINEPREFIX%/%LOCALAPPDATA%/Programs/untapped-companion/Untapped.gg\ Companion.exe`
 
-* The [gather_proton_cmd.sh](https://github.com/sabedevops/wine_untappedgg_companion/blob/master/untappedgg_companion.verb) script shows an example of how to gather and canonicalize those values when running `protontricks`.
+* The [gather_proton_cmd.sh](https://github.com/sabedevops/wine_untappedgg_companion/blob/master/gather_proton_cmd.sh) script shows an example of how to gather and canonicalize those values when running `protontricks`.
 
 * If installing using `wintericks`, you can launch `winetricks shell`
 
